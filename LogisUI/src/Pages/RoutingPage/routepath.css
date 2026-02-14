@@ -1,0 +1,53 @@
+.open-btn {
+  padding: 10px 20px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 20px;
+  font-weight: 600;
+}
+
+.open-btn:hover {
+  background: #1e3a8a;
+}
+
+.sidebar {
+  width: 320px;
+  height: 85vh;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  padding: 15px;
+  overflow-y: auto;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 15px;
+}
+
+.menu-item {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background: #334155;
+}
+
+.arrow {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}

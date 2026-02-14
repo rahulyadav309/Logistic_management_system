@@ -1,0 +1,198 @@
+/* Page Background */
+.bank-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4f7fb, #e8eef7);
+  padding: 40px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.bank-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* Form Card */
+.form-section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.form-section input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 220px;
+  transition: 0.3s ease;
+}
+
+.form-section input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Save / Update Button */
+.form-section button {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.form-section button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Header */
+table thead {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+table th {
+  padding: 14px;
+  text-align: left;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Table Body */
+table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+table tr:hover {
+  background-color: #f3f6fb;
+}
+
+/* Action Buttons */
+table button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+/* Edit Button */
+table button:first-child {
+  background-color: #10b981;
+  color: white;
+}
+
+table button:first-child:hover {
+  background-color: #059669;
+}
+
+/* Delete Button */
+table button:last-child {
+  background-color: #ef4444;
+  color: white;
+}
+
+table button:last-child:hover {
+  background-color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-section input {
+    width: 100%;
+  }
+
+  table th,
+  table td {
+    font-size: 12px;
+  }
+}
+/* ================= SEARCH SECTION ================= */
+
+.search-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.search-section input {
+  padding: 10px 14px;
+  width: 260px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-section input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.search-section button:first-of-type {
+  padding: 9px 16px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-section button:first-of-type:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-1px);
+}
+
+.search-section button:last-of-type {
+  padding: 9px 16px;
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-section button:last-of-type:hover {
+  background-color: #e5e7eb;
+  transform: translateY(-1px);
+}

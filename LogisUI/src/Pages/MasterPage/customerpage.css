@@ -1,0 +1,49 @@
+.form-container {
+  padding: 20px;
+  background: #f4f6f9;
+}
+
+.form-buttons {
+  margin-bottom: 15px;
+}
+
+.form-buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: white;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 10px 20px;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+fieldset{
+    background-color: #f4f6f983;
+}
+input{
+    width: 30%;
+}
+select{
+width: 35%;
+}

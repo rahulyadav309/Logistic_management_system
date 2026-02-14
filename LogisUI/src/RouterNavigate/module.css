@@ -1,0 +1,33 @@
+.module-container {
+  padding: 20px;
+}
+
+.module-container h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.module-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1e293b;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-5px);
+  background: #0ea5e9;
+  color: white;
+}
